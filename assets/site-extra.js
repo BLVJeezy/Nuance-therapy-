@@ -9,17 +9,6 @@
   }
   document.addEventListener('dragstart', function (e) { if (e.target.tagName === 'IMG' || e.target.tagName === 'VIDEO') e.preventDefault(); }, true);
 
-  /* Niet inzoomen (knijpen of dubbeltikken) */
-  ['gesturestart', 'gesturechange', 'gestureend'].forEach(function (ev) { document.addEventListener(ev, function (e) { e.preventDefault(); }, { passive: false }); });
-  document.addEventListener('touchmove', function (e) { if (e.touches && e.touches.length > 1) e.preventDefault(); }, { passive: false });
-  var lastTouch = 0;
-  document.addEventListener('touchend', function (e) {
-    var now = Date.now();
-    if (now - lastTouch < 300 && !(e.target.closest && e.target.closest('a, button, label, summary, input, textarea, select, [contenteditable="true"], [data-h], [data-menu]'))) e.preventDefault();
-    lastTouch = now;
-  }, { passive: false });
-  document.addEventListener('wheel', function (e) { if (e.ctrlKey) e.preventDefault(); }, { passive: false });
-
   if (window.__nuanceRender) return; /* de homepage heeft dit al in zijn eigen code */
 
   function applyContent() { if (window.__nuanceApply) window.__nuanceApply(document); }
