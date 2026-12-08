@@ -1,0 +1,351 @@
+<!doctype html>
+<html lang="nl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
+<title>Edelstenen Zielenkompas: jouw persoonlijke edelstenen | Nuance</title>
+<meta name="description" content="Een persoonlijk verslag over jouw edelstenen en hun betekenis, met numerologie en astrologie, met zorg samengesteld door Anne-Sophie. Eenmalig € 125.">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
+<link rel="icon" type="image/png" sizes="192x192" href="/icon-192.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="manifest" href="/site.webmanifest">
+<meta name="theme-color" content="#3E2A35">
+<link rel="canonical" href="https://www.nuance-therapie.be/edelstenen-zielenkompas">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Playfair+Display:ital,wght@0,400;0,500;1,400;1,500&display=swap">
+<style>
+.hero-blob{position:relative;order:2;flex:none;width:min(42vw,600px);aspect-ratio:1.08/1;margin:0 20px 0 0}
+.pb-clip{position:absolute;inset:0;clip-path:url(#heroBlobClip);-webkit-clip-path:url(#heroBlobClip);overflow:hidden}
+.pb-lines{z-index:1}
+.plek-quote{z-index:2}
+.hb-clip{position:absolute;inset:0;clip-path:url(#heroBlobClip);-webkit-clip-path:url(#heroBlobClip);background:#3E2A35}
+.hb-video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block;pointer-events:none}
+.hb-lines{position:absolute;inset:-6% -2% -6% -6%;width:108%;height:112%;overflow:visible;pointer-events:none}
+.hb-lines path{fill:none;stroke:#8E5676;stroke-opacity:.55;stroke-width:1.2;vector-effect:non-scaling-stroke}
+.hb-lines path+path{stroke-opacity:.3}
+@media (min-width:761px) and (max-width:1060px){.hero-blob{width:40vw}}
+@media (max-width:760px){.hero-row{flex-direction:column !important}.hero-blob{order:0 !important;align-self:center;width:82% !important;margin:104px 0 4px !important;aspect-ratio:1.12/1}}
+.about-stage{max-width:170px !important}@media (max-width:760px){.about-stage{max-width:140px !important}}
+.about-oval{box-shadow:0 0 0 8px #3A2430,0 0 0 9px rgba(214,195,178,.35),0 30px 50px -30px rgba(0,0,0,.6);margin:10px}
+@media (min-width:761px){.about-stage{justify-self:end !important;margin-top:56px}}
+.tech-img{position:relative;aspect-ratio:16/9;overflow:hidden;background:#4C3542;margin-bottom:6px}
+.tech-img img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block}
+/* Vierkante hoeken voor alle knoppen en de dienstenkaarten */
+.btn,a.btn,button.btn,.svc-cta,.val-next,.nav-toggle,.cf-recbtn,.svc-card,.svc-card-img{border-radius:0 !important}
+.svc-cards{display:flex;flex-wrap:wrap;justify-content:center;gap:24px;align-items:stretch}
+.svc-cards>.svc-card{flex:0 1 calc((100% - 48px) / 3);min-width:0}
+.svc-card{display:flex;flex-direction:column;background:#D6C3B2;border-radius:22px;overflow:hidden;box-shadow:0 1px 0 rgba(62,42,53,.06),0 24px 48px -32px rgba(62,42,53,.45)}
+.svc-card-img{position:relative;aspect-ratio:4/3;overflow:hidden;background:#C2AC9C}
+.svc-card-img img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block}
+.svc-card-body{flex:1;display:flex;flex-direction:column;align-items:flex-start;gap:12px;padding:20px 22px 24px}
+.svc-card-n{font-size:12px;font-weight:600;letter-spacing:.18em;color:#74425C}
+.svc-card h3{margin:0;font-family:'Playfair Display',Georgia,serif;font-weight:400;font-size:clamp(1.3rem,1.7vw,1.5rem);line-height:1.2;letter-spacing:-.005em;color:#3E2A35}
+.svc-card .svc-text{margin:0;font-size:15px;line-height:1.65;color:#5A4450;white-space:pre-line}
+.svc-dots{display:none;justify-content:center;gap:8px;margin-top:-6px}
+.svc-dots i{width:7px;height:7px;border-radius:999px;background:rgba(62,42,53,.22);transition:width 240ms cubic-bezier(.2,.8,.2,1),background 240ms ease}
+.svc-dots i.on{width:22px;background:#74425C}
+.svc-cta{margin-top:auto}
+.svc-more summary{list-style:none;cursor:pointer;display:inline-flex;align-items:center;min-height:36px;font-size:14px;font-weight:600;color:#74425C;text-decoration:underline;text-underline-offset:4px}
+.svc-more summary::-webkit-details-marker{display:none}
+.svc-more .m-close,.svc-more[open] .m-open{display:none}
+.svc-more[open] .m-close{display:inline}
+.svc-more[open] summary{order:2}
+.svc-more[open]{display:flex;flex-direction:column;gap:8px}
+.svc-meta{margin:auto 0 0;align-self:stretch;padding:12px 14px;border-radius:14px;background:rgba(62,42,53,.06);font-size:13.5px;font-weight:500;line-height:1.7;color:#3E2A35;white-space:pre-line}
+.svc-cta{display:inline-flex;align-items:center;gap:10px;min-height:48px;margin-top:auto;padding:0 20px;border-radius:999px;background:#74425C;color:#F6EEE8 !important;text-decoration:none;font-size:14.5px;font-weight:500;transition:transform 100ms ease-out,filter 160ms ease}
+.svc-cta:hover{filter:brightness(1.08)}
+.svc-cta:active{transform:scale(.97)}
+@media (max-width:1060px){.svc-cards>.svc-card{flex-basis:calc((100% - 24px) / 2)}}
+@media (max-width:640px){
+.svc-cards{display:flex;flex-wrap:nowrap !important;overflow-x:auto;scroll-snap-type:x mandatory;gap:14px;margin:0 -24px;padding:4px 24px 18px;scroll-padding:0 24px;-webkit-overflow-scrolling:touch;scrollbar-width:none}
+.svc-cards::-webkit-scrollbar{display:none}
+.svc-cards>.svc-card{flex:0 0 82%;scroll-snap-align:center}
+.svc-cards{touch-action:pan-x pan-y;overscroll-behavior-x:contain}
+.svc-dots{display:flex !important}
+.svc-cards{justify-content:flex-start}
+}
+.cf .cf-s{display:none;flex-direction:column;gap:16px}
+.cf[data-step="1"] .cf-s1,.cf[data-step="2"] .cf-s2,.cf[data-step="4"] .cf-s4{display:flex}
+.cf[data-step="1"] .cf-prev,.cf[data-step="2"] .cf-next,.cf[data-step="4"] .cf-nav,.cf[data-step="4"] .cf-head{display:none !important}
+.cf:not([data-step="2"]) .cf-send{display:none !important}
+.cf-bars{display:grid;grid-template-columns:repeat(2,1fr);gap:6px}
+.cf-bar{display:block;height:4px;border-radius:4px;background:rgba(234,227,218,.14);transition:background 300ms ease}
+.cf[data-step="1"] .cf-bar:nth-child(-n+1),.cf[data-step="2"] .cf-bar:nth-child(-n+2){background:#D6C3B2}
+.cf-two{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+@media (max-width:560px){.cf-two{grid-template-columns:1fr}}
+.cf-photos{display:flex;flex-wrap:wrap;gap:10px}
+.cf-ph{position:relative;width:76px;height:76px;border-radius:14px;overflow:hidden;background:#2E1F28}
+.cf-ph img{width:100%;height:100%;object-fit:cover;display:block}
+.cf-x{position:absolute;top:4px;right:4px;width:26px;height:26px;border-radius:50%;border:0;background:rgba(30,15,24,.78);color:#fff;cursor:pointer;font-size:17px;line-height:1;padding:0}
+.cf-add{position:relative;width:76px;height:76px;box-sizing:border-box;border-radius:14px;border:1.5px dashed rgba(214,195,178,.5);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;color:#D6C3B2;cursor:pointer}
+.cf-add input{position:absolute;inset:0;width:100%;height:100%;opacity:0;cursor:pointer}
+.cf-add[data-full="true"]{display:none}
+.cf-rec{display:flex;flex-wrap:wrap;align-items:center;gap:10px}
+.cf-recbtn{display:inline-flex;align-items:center;gap:10px;min-height:46px;padding:0 18px;border-radius:999px;border:0;background:rgba(234,227,218,.1);color:#EAE3DA;font:inherit;font-size:14.5px;cursor:pointer;box-shadow:inset 0 0 0 1px rgba(234,227,218,.18)}
+.cf-dot{display:block;width:10px;height:10px;border-radius:50%;background:#E07A8B}
+.cf[data-rec="rec"] .cf-recbtn{background:rgba(224,122,139,.16)}
+.cf[data-rec="rec"] .cf-dot{animation:cfpulse 1s ease-in-out infinite}
+@keyframes cfpulse{50%{opacity:.2}}
+.cf-audio{display:none;height:40px;max-width:100%}
+.cf[data-rec="done"] .cf-audio{display:block}
+.cf-recdel{display:none}
+.cf[data-rec="done"] .cf-recdel{display:inline-flex}
+.cf-recdel,.cf-back{align-items:center;background:none;border:0;color:#D6C3B2;font:inherit;font-size:14.5px;cursor:pointer;min-height:44px;padding:0 6px;text-decoration:underline;text-underline-offset:4px}
+.cf-back{display:inline-flex;align-self:flex-start}
+.cf-err{margin:0;font-size:14px;color:#F1C9CF}
+.cf-err:empty{display:none}
+.cf-nav{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+.cf[data-sending="true"] .cf-send{opacity:.6;pointer-events:none}
+.cf-hp{position:absolute !important;left:-9999px !important;width:1px;height:1px;opacity:0}
+@media (prefers-reduced-motion:reduce){.cf[data-rec="rec"] .cf-dot{animation:none}}
+:root{--accent:#74425C}
+html{scroll-behavior:smooth}
+body{margin:0;background:#3E2A35}
+a{color:#D6C3B2}a:hover{color:#EAE3DA}
+::selection{background:#A58572;color:#3E2A35}
+.btn{transition:transform 120ms ease-out,filter 180ms ease-out}
+.btn:hover{filter:brightness(1.18);color:#EAE3DA}
+.btn:active{transform:scale(.97)}
+.navlink{transition:color 160ms ease-out}
+.navlink:hover{color:#D6C3B2}
+:focus-visible{outline:2px solid #D6C3B2;outline-offset:3px;border-radius:8px}
+.fld{transition:border-color 160ms ease-out,box-shadow 160ms ease-out}
+.fld:focus{outline:none;border-color:#3E2A35;box-shadow:0 0 0 3px rgba(234,227,218,.55)}
+.rise{animation:rise .9s cubic-bezier(.2,.7,.2,1) both}
+.rise.d1{animation-delay:.12s}.rise.d2{animation-delay:.26s}.rise.d3{animation-delay:.4s}
+@keyframes rise{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}
+.about-img{transition:opacity 900ms ease,transform 1600ms cubic-bezier(.2,.7,.2,1)}
+.thumb{transition:box-shadow 260ms ease-out,opacity 260ms ease-out,transform 120ms ease-out}
+.thumb:hover{opacity:1 !important}
+.thumb:active{transform:scale(.94)}
+.tab{transition:background-color 220ms ease-out,transform 120ms ease-out}
+.tab[aria-pressed="false"]:hover{background-color:rgba(234,227,218,.05) !important}
+.tab:active{transform:scale(.985)}
+.acc-wrap{display:none}
+.val{transition:background-color 320ms ease-out,color 320ms ease-out,box-shadow 320ms ease-out,transform 120ms ease-out}
+.val[aria-pressed="false"]:hover{color:#EAE3DA !important}
+.val:active{transform:scale(.94)}
+.val-bar.run{animation:valbar 3600ms linear both}
+@keyframes valbar{from{width:0}to{width:100%}}
+@keyframes valA{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
+@keyframes valB{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
+.val-next{transition:background-color 160ms ease-out,transform 120ms ease-out}
+.val-next:hover{background-color:rgba(234,227,218,.12) !important}
+.val-next:active{transform:scale(.97)}
+.nav-toggle{display:none}
+.info-item summary::-webkit-details-marker{display:none}
+@media (min-width:1000px){.svc-panel{grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr) !important;align-items:start !important}.svc-panel .svc-img{position:sticky;top:110px}}
+.info-item[open] .info-plus{transform:rotate(45deg)}
+.info-item summary:focus-visible{outline:2px solid #D6C3B2;outline-offset:4px;border-radius:8px}
+.hero-video::-webkit-media-controls,.hero-video::-webkit-media-controls-start-playback-button,.hero-video::-webkit-media-controls-overlay-play-button{display:none !important;-webkit-appearance:none;opacity:0 !important}
+.nav{background:#2B1622;transition:background-color 300ms ease,border-color 300ms ease}
+.nav.scrolled,.nav:has(.nav-panel):not(:has(#mobile-menu[hidden])){background:rgba(43,22,34,.9);backdrop-filter:blur(18px) saturate(150%);-webkit-backdrop-filter:blur(18px) saturate(150%);border-bottom-color:transparent !important}
+.hero-shade{background:none}
+.hero-row{display:flex;align-items:center;justify-content:space-between;gap:clamp(24px,4vw,72px)}
+.hero-row>.hero-copy{flex:1 1 auto;min-width:0}
+.hero-pop{position:relative;order:2;flex:none;width:clamp(260px,28vw,420px);aspect-ratio:4/5.2;margin-right:24px;margin-top:40px}
+.hero-pop-card{position:absolute;inset:0;border-radius:50%;overflow:hidden;background:#D6C3B2;box-shadow:0 40px 70px -40px rgba(62,42,53,.45)}
+.about-stage > p{font-size:12px !important;padding:8px 12px !important;gap:8px !important;left:50% !important;max-width:none !important}
+.hero-pop-ring{position:absolute;inset:-14px;border-radius:50%;border:1px solid rgba(116,66,92,.28)}
+.hero-pop-img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 18%;display:block;pointer-events:none}
+.hero-pop-fade{display:none}
+.g-viewport{}
+.g-track{list-style:none;margin:0 auto;padding:0 24px;max-width:1240px;box-sizing:border-box;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.g-viewport:hover .g-track{animation-play-state:paused}
+.g-tile{aspect-ratio:4/5;border-radius:0;overflow:hidden;box-shadow:0 18px 40px -24px rgba(0,0,0,.6)}
+.g-tile img{width:100%;height:100%;object-fit:cover;display:block}
+
+@keyframes gscroll{to{transform:translateX(calc(-50% - 8px))}}
+@media (max-width:640px){.g-track{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none}.g-track::-webkit-scrollbar{display:none}.g-tile{flex:0 0 78%;scroll-snap-align:center}}
+@media (max-width:900px){
+.nav-links{display:none !important}
+.nav-toggle{display:inline-flex !important}
+}
+@media (min-width:901px){.nav-panel{display:none !important}}
+@media (min-width:761px) and (max-width:1060px){.hero-kicker .k-long{display:none}.hero-kicker .k-short{display:inline !important}.hero-pop{width:clamp(210px,27vw,290px) !important}}
+@media (max-width:760px){
+.hero{min-height:100svh !important;min-height:max(100svh,700px) !important;align-items:flex-end !important}
+.hero-media{left:0 !important;top:0 !important;bottom:30% !important;height:auto !important}
+.hero-video{object-position:46% 50% !important}
+.hero-row{flex-direction:column !important;align-items:stretch !important;gap:22px !important}
+.hero-pop{order:0 !important;align-self:center !important;width:min(48vw,195px) !important;margin:104px 0 0 !important}
+.hero-canvas{display:none !important}
+.hero-shade{background:none !important}
+.hero-silk{height:150px !important}
+.hero-sub,.hero-body{display:none !important}
+.hero-copy{padding:0 24px 128px !important;gap:18px !important;max-width:none !important}
+.hero-title{font-size:clamp(2.3rem,10.4vw,3.2rem) !important;line-height:1.06 !important;text-wrap:wrap !important}
+.hero-kicker{font-size:10.5px !important;letter-spacing:.2em !important;gap:12px !important}
+.hero-kicker>span:first-child{width:28px !important}
+.hero-kicker .k-long{display:none}
+.hero-kicker .k-short{display:inline !important}
+.hero-cta .btn{width:100%;justify-content:center;box-sizing:border-box;min-height:58px !important}
+.nav-cta{min-height:44px !important;padding:0 18px !important;font-size:13.5px !important}
+.svc-panel{display:none !important}
+.tabs{gap:10px !important}
+.acc-item{background:#4A3540;border-radius:20px;overflow:hidden;scroll-margin-top:96px;box-shadow:inset 0 0 0 1px rgba(234,227,218,.07)}
+.tab{border-radius:0 !important;padding:12px 16px 12px 12px !important;border-bottom:0 !important;background:transparent !important}
+.tab .tab-arrow{transform:rotate(90deg);opacity:1 !important}
+.tab[aria-pressed="true"] .tab-arrow{transform:rotate(-90deg)}
+.acc-wrap{display:grid !important;grid-template-rows:0fr;transition:grid-template-rows 420ms cubic-bezier(.2,.8,.2,1)}
+.acc-wrap.open{grid-template-rows:1fr}
+.acc-clip{visibility:hidden;opacity:0;transition:opacity 260ms ease-out,visibility 0s linear 420ms}
+.acc-wrap.open .acc-clip{visibility:visible;opacity:1;transition:opacity 320ms ease-out 120ms,visibility 0s}
+.about-stage{max-width:140px !important}
+.about-stage > p{position:relative !important;left:50% !important;bottom:auto !important;transform:translateX(-50%);margin:12px 0 0 !important;display:flex !important;width:max-content;max-width:none !important;background:rgba(234,227,218,.1) !important;color:#EAE3DA !important;box-shadow:none !important}
+.thumb{width:60px !important;height:60px !important}
+.plek-quote{position:relative !important;right:auto !important;bottom:auto !important;width:auto !important;margin-top:-56px !important;margin-left:18px !important}
+.foot-grid{text-align:center}
+.foot-grid>div{align-items:center !important}
+.foot-bottom{justify-content:center !important;text-align:center}
+.contact-btn .btn,.form-send{width:100%;justify-content:center;box-sizing:border-box}
+}
+@media (prefers-reduced-motion:reduce){
+.rise,.val-bar.run{animation:none}
+html{scroll-behavior:auto}
+.btn,.val,.val-next,.tab,.acc-wrap,.acc-clip,.about-img,.thumb{transition:none !important}
+}
+@media (prefers-reduced-transparency:reduce){
+.nav.scrolled{background:#2B1622 !important;backdrop-filter:none !important;-webkit-backdrop-filter:none !important}
+}
+</style>
+<style>
+.pv-hero{padding:clamp(130px,14vw,190px) 24px clamp(32px,4vw,52px);max-width:860px;margin:-79px auto 0;box-sizing:border-box;text-align:center}
+.pv-hero p.k{justify-content:center}
+.pv-hero p.k{margin:0 0 18px;display:flex;align-items:center;gap:14px;font:600 12.5px/1 Inter,sans-serif;letter-spacing:.2em;text-transform:uppercase;color:#D6C3B2}
+.pv-hero p.k:before{content:"";width:40px;height:1px;background:#D6C3B2}
+.pv-hero h1{margin:0;font-family:'Playfair Display',Georgia,serif;font-weight:400;font-size:clamp(2.3rem,4.6vw,3.6rem);line-height:1.1;color:#F6EEE8}
+.pv-hero .lead{margin:20px 0 0;font-size:clamp(1rem,1.25vw,1.1rem);color:#DDD0C6}
+.pv-body{max-width:860px;margin:0 auto;padding:0 24px clamp(64px,8vw,120px);box-sizing:border-box}
+.pv-sec{padding:28px 0;border-top:1px solid rgba(234,227,218,.14)}
+.pv-sec h2{margin:0 0 12px;font-family:'Playfair Display',Georgia,serif;font-weight:400;font-size:clamp(1.35rem,2vw,1.7rem);color:#EAE3DA}
+.pv-sec p,.pv-sec li{font:400 15.5px/1.75 Inter,sans-serif;color:#DDD0C6}
+.pv-sec p{margin:0 0 12px}
+.pv-sec ul{margin:0 0 12px;padding-left:20px}
+.pv-sec a{color:#E6C3C9}
+.pv-date{margin:8px 0 0;font-size:13.5px;color:#BFAEA3}
+</style>
+<script src="/site-content.js"></script><script src="https://solyn22.lovable.app/api/public/beheer?a=content&site=nuance"></script><script src="/site-edit.js" defer></script>
+<meta property="og:type" content="website">
+<meta property="og:title" content="Edelstenen Zielenkompas: jouw persoonlijke edelstenen | Nuance">
+<meta property="og:description" content="Een persoonlijk verslag over jouw edelstenen en hun betekenis, met numerologie en astrologie, met zorg samengesteld door Anne-Sophie. Eenmalig € 125.">
+<meta property="og:url" content="https://www.nuance-therapie.be/edelstenen-zielenkompas">
+<meta property="og:image" content="https://www.nuance-therapie.be/og-nuance.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<style>
+.sp-crumb{max-width:1100px;margin:0 auto;padding:0 24px;font-size:13.5px;color:#BFAEA3}
+.sp-crumb a{color:#D6C3B2;text-underline-offset:4px}
+.sp-hero{max-width:1100px;margin:-79px auto 0;padding:clamp(120px,13vw,170px) 24px clamp(36px,5vw,64px);box-sizing:border-box;display:grid;grid-template-columns:1.1fr .9fr;gap:clamp(28px,5vw,64px);align-items:center}
+.sp-hero .k{margin:0 0 18px;display:flex;align-items:center;gap:14px;font:600 12.5px/1 Inter,sans-serif;letter-spacing:.2em;text-transform:uppercase;color:#D6C3B2}
+.sp-hero .k:before{content:"";width:40px;height:1px;background:#D6C3B2}
+.sp-hero h1{margin:0;font-family:'Playfair Display',Georgia,serif;font-weight:400;font-size:clamp(2.2rem,4.4vw,3.4rem);line-height:1.1;color:#F6EEE8}
+.sp-hero .lead{margin:20px 0 0;font-size:clamp(1rem,1.25vw,1.12rem);line-height:1.7;color:#DDD0C6}
+.sp-btns{display:flex;flex-wrap:wrap;gap:12px 18px;align-items:center;margin-top:28px}
+.sp-btn{display:inline-flex;align-items:center;min-height:48px;padding:0 26px;background:#EAE3DA;color:#3E2A35;text-decoration:none;font:600 15px/1 Inter,sans-serif}
+.sp-btn:active{transform:scale(.97)}
+.sp-link{color:#E6C3C9;text-underline-offset:5px;font-size:15px}
+.sp-img{position:relative;aspect-ratio:4/5;overflow:hidden;border-radius:200px 200px 24px 24px;background:#4C3542;box-shadow:0 30px 60px -30px rgba(0,0,0,.6)}
+.sp-img img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block}
+.sp-body{max-width:860px;margin:0 auto;padding:0 24px clamp(56px,7vw,100px);box-sizing:border-box}
+.sp-sec{padding:30px 0;border-top:1px solid rgba(234,227,218,.14)}
+.sp-sec h2{margin:0 0 14px;font-family:'Playfair Display',Georgia,serif;font-weight:400;font-size:clamp(1.4rem,2.1vw,1.8rem);color:#EAE3DA}
+.sp-sec h3{margin:18px 0 8px;font:600 16px/1.4 Inter,sans-serif;color:#EAE3DA}
+.sp-sec p,.sp-sec li{font:400 16px/1.75 Inter,sans-serif;color:#DDD0C6}
+.sp-sec p{margin:0 0 12px}.sp-sec ul{margin:0 0 12px;padding-left:20px}.sp-sec li{margin:3px 0}
+.sp-sec a{color:#E6C3C9;text-underline-offset:4px}
+.sp-price{width:100%;border-collapse:collapse;margin:4px 0 10px;font-size:15.5px}
+.sp-price td{padding:12px 0;border-bottom:1px solid rgba(234,227,218,.14);color:#EAE3DA}
+.sp-price td:nth-child(2){color:#BFAEA3;white-space:nowrap;padding:12px 18px}
+.sp-price td:last-child{text-align:right;white-space:nowrap;font-weight:600}
+.sp-note{font-size:14px !important;color:#BFAEA3 !important}
+.sp-faq details{border-bottom:1px solid rgba(234,227,218,.14)}
+.sp-faq summary{cursor:pointer;list-style:none;padding:16px 0;font:500 16.5px/1.45 Inter,sans-serif;color:#EAE3DA;display:flex;justify-content:space-between;gap:16px}
+.sp-faq summary::-webkit-details-marker{display:none}
+.sp-faq summary:after{content:"+";color:#D6C3B2;font-size:20px;line-height:1}
+.sp-faq details[open] summary:after{content:"–"}
+.sp-faq details p{margin:0 0 16px}
+.sp-cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px;margin-top:6px}
+.sp-cards a{display:block;padding:16px 18px;background:rgba(234,227,218,.06);border:1px solid rgba(234,227,218,.14);color:#EAE3DA;text-decoration:none;font:500 15.5px/1.4 Inter,sans-serif}
+.sp-cards a span{display:block;margin-top:4px;font-size:13.5px;font-weight:400;color:#BFAEA3}
+.sp-cta{margin:clamp(20px,3vw,32px) 0 0;padding:clamp(26px,4vw,40px);background:#4C3542;text-align:center}
+.sp-cta h2{margin:0 0 10px;font-family:'Playfair Display',Georgia,serif;font-weight:400;font-size:clamp(1.4rem,2.2vw,1.9rem);color:#F6EEE8}
+.sp-cta p{margin:0 auto 20px;max-width:560px;color:#DDD0C6;font-size:15.5px;line-height:1.7}
+.sp-cta .sp-btns{justify-content:center;margin-top:0}
+@media (max-width:820px){.sp-hero{grid-template-columns:1fr;padding-top:118px}.sp-img{max-width:340px;width:80%;justify-self:center;order:-1;margin-top:8px}}
+</style>
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Service", "@id": "https://www.nuance-therapie.be/edelstenen-zielenkompas#dienst", "name": "Edelstenen Zielenkompas", "serviceType": "Edelstenen Zielenkompas", "description": "Een persoonlijk verslag over jouw edelstenen en hun betekenis, met numerologie en astrologie, met zorg samengesteld door Anne-Sophie. Eenmalig € 125.", "url": "https://www.nuance-therapie.be/edelstenen-zielenkompas", "provider": {"@id": "https://www.nuance-therapie.be/#praktijk"}, "areaServed": ["Bilzen-Hoeselt", "Bilzen", "Hoeselt", "Hasselt", "Genk", "Tongeren", "Limburg"], "offers": [{"@type": "Offer", "name": "Persoonlijk digitaal verslag (pdf)", "price": "125", "priceCurrency": "EUR"}]}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Hoeveel kost een persoonlijk Zielenkompas?", "acceptedAnswer": {"@type": "Answer", "text": "Een eenmalige investering van € 125. Je ontvangt een uitgebreid digitaal verslag (pdf), volledig op maat samengesteld, dat je blijvend kunt raadplegen zonder abonnement of bijkomende kosten."}}, {"@type": "Question", "name": "Wat als ik mijn geboorteuur niet ken?", "acceptedAnswer": {"@type": "Answer", "text": "Ook dan kun je een Zielenkompas aanvragen. Bepaalde astrologische onderdelen kunnen zonder exact geboorteuur minder nauwkeurig of niet uitgewerkt worden."}}, {"@type": "Question", "name": "Is het Zielenkompas een vorm van therapie?", "acceptedAnswer": {"@type": "Answer", "text": "Nee. Het Zielenkompas is bedoeld voor spirituele inspiratie, zelfontdekking en zelfreflectie. Het vervangt geen medisch of psychologisch advies."}}]}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.nuance-therapie.be/"}, {"@type": "ListItem", "position": 2, "name": "Edelstenen Zielenkompas", "item": "https://www.nuance-therapie.be/edelstenen-zielenkompas"}]}]}</script>
+</head>
+<body style="margin:0;background:#3E2A35;color:#EAE3DA;font-family:Inter,'Helvetica Neue',Arial,sans-serif;font-size:16px;line-height:1.6">
+<header class="nav" style="position: sticky; top: 0; z-index: 20; border-bottom: 1px solid rgba(234,227,218,0.12)">
+<div style="max-width: 1240px; margin: 0 auto; padding: 12px 24px; display: flex; align-items: center; justify-content: space-between; gap: 24px">
+<a href="/#top" aria-label="Nuance — naar boven" style="display: flex; align-items: center; min-height: 48px">
+<img src="assets/logo-licht.png" alt="Nuance" style="height: 54px; width: auto; display: block" data-ei="ie9970e9760">
+</a>
+<nav class="nav-links" aria-label="Hoofdmenu" style="display: flex; align-items: center; gap: 38px; font-size: 15px; font-weight: 500">
+<a class="navlink" href="/#welkom" style="color: #EAE3DA; text-decoration: none; padding: 12px 0" data-ek="ta478bbe12b">Over mij</a>
+<a class="navlink" href="/#diensten" style="color: #EAE3DA; text-decoration: none; padding: 12px 0" data-ek="t924ba0326b">Diensten</a>
+<a class="navlink" href="/#werkwijze" style="color: #EAE3DA; text-decoration: none; padding: 12px 0" data-ek="t8df2ea3297">Werkwijze</a>
+<a class="navlink" href="/#contact" style="color: #EAE3DA; text-decoration: none; padding: 12px 0" data-ek="t1bbbbc7641">Contact</a>
+<a class="navlink" href="https://www.nuance-therapie.be/faq" style="color: #EAE3DA; text-decoration: none; padding: 12px 0" data-ek="ta9f3603da3">FAQ</a>
+</nav>
+<div style="display: flex; align-items: center; gap: 12px">
+<a class="btn nav-cta" href="/#contact" style="display: inline-flex; align-items: center; min-height: 44px; padding: 0 24px; border-radius: 999px; background: var(--accent); color: #EAE3DA; text-decoration: none; font-size: 14.5px; font-weight: 500; box-shadow: inset 0 0 0 1px rgba(234,227,218,0.16)" data-ek="t3fda446027">Intakegesprek</a>
+<button class="nav-toggle" type="button" aria-label="Menu openen of sluiten" data-menu="toggle" aria-expanded="false" aria-controls="mobile-menu" style="align-items: center; justify-content: center; width: 48px; height: 48px; border: 0; border-radius: 999px; background: rgba(234,227,218,0.12); color: #EAE3DA; cursor: pointer">
+<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16"></path><path d="M4 12h16"></path><path d="M4 17h16"></path></svg>
+</button>
+</div>
+</div>
+<div id="mobile-menu" hidden>
+<nav class="nav-panel" aria-label="Mobiel menu" style="display: flex; flex-direction: column; gap: 4px; padding: 8px 24px 24px; font-size: 18px; font-weight: 500">
+<a href="/#welkom" data-menu="close" style="color: #EAE3DA; text-decoration: none; padding: 12px 0" data-ek="ta478bbe12b">Over mij</a>
+<a href="/#diensten" data-menu="close" style="color: #EAE3DA; text-decoration: none; padding: 12px 0" data-ek="t924ba0326b">Diensten</a>
+<a href="/#werkwijze" data-menu="close" style="color: #EAE3DA; text-decoration: none; padding: 12px 0" data-ek="t8df2ea3297">Werkwijze</a>
+<a href="/#contact" data-menu="close" style="color: #EAE3DA; text-decoration: none; padding: 12px 0" data-ek="t1bbbbc7641">Contact</a>
+<a href="https://www.nuance-therapie.be/faq" data-menu="close" style="color: #EAE3DA; text-decoration: none; padding: 12px 0" data-ek="ta9f3603da3">FAQ</a>
+<a class="btn" href="/#contact" data-menu="close" style="display: inline-flex; align-items: center; justify-content: center; min-height: 52px; margin-top: 12px; border-radius: 999px; background: var(--accent); color: #EAE3DA; text-decoration: none; font-size: 16px; box-shadow: inset 0 0 0 1px rgba(234,227,218,0.16)" data-ek="t27abdec7e0">Vraag een intakegesprek aan</a>
+</nav>
+</div>
+</header>
+<main id="top">
+<nav class="sp-crumb" aria-label="Kruimelpad" style="position:relative;z-index:2;padding-top:96px;margin-bottom:-96px"><a href="/" data-ek="t105d9315ba">Home</a> › Edelstenen Zielenkompas</nav><section class="sp-hero"><div><p class="k" data-ek="t4ec7fdcbcd">Begeleiding bij Nuance</p><h1 data-ek="t4b211ca002">Edelstenen Zielenkompas</h1><p class="lead" data-ek="t06aa548b2f">Een bijzondere reis naar zelfontdekking, helemaal afgestemd op wie jij bent. Een persoonlijk naslagwerk waarnaar je telkens opnieuw kunt teruggrijpen, ook tijdens nieuwe levensfases.</p><div class="sp-btns"><a class="sp-btn" href="/#contact" data-ek="tda342364ff">Vraag je Zielenkompas aan</a><a class="sp-link" href="#tarieven" data-ek="t6740d96c8f">Bekijk de tarieven</a></div></div><div class="sp-img"><img src="assets/dienst-edelstenen-zielenkompas.jpg" alt="Persoonlijk Edelstenen Zielenkompas van Nuance met edelstenen en hun betekenis" width="800" height="1000" loading="eager" data-ei="i5ba3c0a32a"></div></section><div class="sp-body"><section class="sp-sec"><h2 data-ek="t6df132a84a">Wat is het Edelstenen Zielenkompas?</h2><p data-ek="t4dc64651a6">Het Persoonlijk Edelstenen Zielenkompas is een uitgebreid en volledig op maat samengesteld verslag waarin numerologie, astrologie en de symbolische betekenis van edelstenen samenkomen. Een uitnodiging om jezelf vanuit een ander perspectief te ontdekken en stil te staan bij jouw persoonlijkheid, kwaliteiten, levenspad en persoonlijke intenties.</p><p data-ek="t26494ffcba">Het is geen automatisch gegenereerd standaardverslag. Ieder Zielenkompas wordt door mij persoonlijk samengesteld, met zorg en aandacht.</p></section><section class="sp-sec"><h2 data-ek="tb4ab592556">Wat staat er in jouw Zielenkompas?</h2><ul><li data-ek="t2ad0b7a1ff">jouw persoonlijke numerologische profiel, levenspadgetal en zielsgetal;</li><li data-ek="t9993836e32">een astrologische duiding;</li><li data-ek="t8053ce0db2">jouw geboortestenen en een persoonlijke selectie van edelstenen;</li><li data-ek="t201780ff6a">de symbolische betekenis van iedere geselecteerde edelsteen;</li><li data-ek="t40c14a6a30">edelstenen afgestemd op jouw wensen en intenties;</li><li data-ek="t14e3b7eca2">spirituele thema’s en chakra’s;</li><li data-ek="t1d8120fe6b">een persoonlijke edelstenencombinatie;</li><li data-ek="t85f7989f68">tips voor het gebruiken, reinigen en verzorgen van edelstenen.</li></ul></section><section class="sp-sec"><h2 data-ek="t010706616b">Welke gegevens heb ik nodig?</h2><ul><li data-ek="t56af5bd350">jouw volledige voornaam, inclusief eventuele tweede en derde voornamen zoals vermeld bij je geboorte;</li><li data-ek="t0620af4e0b">jouw achternaam bij geboorte en, indien verschillend, jouw huidige achternaam;</li><li data-ek="t41b14c2a8a">jouw volledige geboortedatum, geboorteplaats en geboorteland;</li><li data-ek="t8783b3dd44">jouw exacte geboorteuur, indien gekend;</li><li data-ek="te2e91e9811">jouw e-mailadres;</li><li data-ek="t7ad87c1ddd">optioneel: wat je graag wilt versterken, persoonlijke wensen en intenties, en edelstenen die jou aanspreken.</li></ul><p data-ek="tae1cd479ab">Ken je jouw geboorteuur niet? Ook dan kun je een Zielenkompas aanvragen. Bepaalde astrologische onderdelen kunnen dan minder nauwkeurig of niet uitgewerkt worden.</p></section><section class="sp-sec"><h2 data-ek="t1baa26e0e8">Hoe vraag je het aan?</h2><p data-ek="t1fed88f90d">Via het contactformulier: kies bij ‘Dienst’ voor Edelstenen Zielenkompas. Na ontvangst van jouw aanvraag neem ik persoonlijk contact met je op.</p><p class="sp-note" data-ek="tc161013430">Het Zielenkompas is bedoeld voor spirituele inspiratie, verwondering en zelfreflectie. Astrologie, numerologie en energetische interpretaties van edelstenen zijn geen wetenschappelijk onderbouwde diagnostische of therapeutische methoden. Het verslag vervangt geen medisch of psychologisch advies.</p></section><section class="sp-sec" id="tarieven"><h2 data-ek="t25450babfb">Tarieven</h2><table class="sp-price"><tr><td>Persoonlijk digitaal verslag (pdf)</td><td></td><td>€ 125</td></tr></table><p class="sp-note" data-ek="tbc9fb3ff90">Eenmalige investering, zonder abonnement of bijkomende kosten.</p></section><section class="sp-sec sp-faq"><h2 data-ek="t3319726e59">Veelgestelde vragen</h2><details><summary>Hoeveel kost een persoonlijk Zielenkompas?</summary><p data-ek="td85d95efcf">Een eenmalige investering van € 125. Je ontvangt een uitgebreid digitaal verslag (pdf), volledig op maat samengesteld, dat je blijvend kunt raadplegen zonder abonnement of bijkomende kosten.</p></details><details><summary>Wat als ik mijn geboorteuur niet ken?</summary><p data-ek="ta70ef7291a">Ook dan kun je een Zielenkompas aanvragen. Bepaalde astrologische onderdelen kunnen zonder exact geboorteuur minder nauwkeurig of niet uitgewerkt worden.</p></details><details><summary>Is het Zielenkompas een vorm van therapie?</summary><p data-ek="t515946ffb8">Nee. Het Zielenkompas is bedoeld voor spirituele inspiratie, zelfontdekking en zelfreflectie. Het vervangt geen medisch of psychologisch advies.</p></details></section><section class="sp-sec"><h2 data-ek="t79936aa9c6">Andere begeleidingsvormen</h2><div class="sp-cards"><a href="/life-coaching" data-ek="teb68f7eefe">Life coaching<span data-ek="t2d21038315">vanaf € 60</span></a><a href="/angstcoaching" data-ek="tb58c23a111">Angstcoaching<span data-ek="t2d21038315">vanaf € 60</span></a><a href="/relatietherapie" data-ek="tc9b160bf1b">Relatietherapie<span data-ek="td8f1c0c542">vanaf € 85</span></a><a href="/kinder-en-jongerencoaching" data-ek="tb36e0fab4c">Kinder- &amp; jongerencoaching<span data-ek="t2d21038315">vanaf € 60</span></a></div></section><section class="sp-cta"><h2 data-ek="t9eb1ac9473">Zet de eerste stap</h2><p data-ek="ta006e31dcf">Vraag vrijblijvend een intakegesprek aan via het contactformulier, per e-mail of met een WhatsApp-bericht. Je ontvangt doorgaans binnen 48 uur op werkdagen een persoonlijk antwoord.</p><div class="sp-btns"><a class="sp-btn" href="/#contact" data-ek="tdacf02ecfa">Vraag een intake aan</a><a class="sp-link" href="https://wa.me/32489825530" target="_blank" rel="noopener" data-ek="t2600bb5a8c">Stuur een WhatsApp-bericht</a></div></section></div></main>
+<footer style="background: #35232D">
+<div class="foot-grid" style="max-width: 1240px; margin: 0 auto; padding: 40px 24px 40px; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(240px, 100%), 1fr)); gap: 40px">
+<div style="display: flex; flex-direction: column; gap: 16px; align-items: flex-start">
+<img src="assets/logo-licht.png" alt="Nuance" style="height: 84px; width: auto" data-ei="ie9970e9760">
+<p style="margin: 0 0 0 -0.07em; color: #BFAEA3; font-size: 15px" data-ek="t31bdf7814f">Omdat het leven meer dan één kleur kent.</p>
+</div>
+<div style="display: flex; flex-direction: column; gap: 6px; font-size: 15px">
+<h3 style="margin: 0 0 6px; font-size: 12.5px; font-weight: 600; letter-spacing: 0.16em; text-transform: uppercase; color: #D6C3B2" data-ek="tdde5419f90">Praktijk</h3>
+<p style="margin: 0; color: #DDD0C6" data-ek="tba1122259c">Wagenstraat 6<br>3740 Bilzen-Hoeselt, België</p>
+<p style="margin: 0; color: #BFAEA3" data-ek="td755c41b52">Parkeren rechts naast de woning, ingang via de rechterzijkant.</p>
+</div>
+<div style="display: flex; flex-direction: column; gap: 6px; font-size: 15px">
+<h3 style="margin: 0 0 6px; font-size: 12.5px; font-weight: 600; letter-spacing: 0.16em; text-transform: uppercase; color: #D6C3B2" data-ek="ta09f3185b9">Begeleiding</h3>
+<a href="https://www.nuance-therapie.be/life-coaching" style="min-height: 32px; display: inline-flex; align-items: center; text-underline-offset: 5px" data-ek="teb68f7eefe">Life coaching</a>
+<a href="https://www.nuance-therapie.be/angstcoaching" style="min-height: 32px; display: inline-flex; align-items: center; text-underline-offset: 5px" data-ek="tb58c23a111">Angstcoaching</a>
+<a href="https://www.nuance-therapie.be/relatietherapie" style="min-height: 32px; display: inline-flex; align-items: center; text-underline-offset: 5px" data-ek="tc9b160bf1b">Relatietherapie</a>
+<a href="https://www.nuance-therapie.be/kinder-en-jongerencoaching" style="min-height: 32px; display: inline-flex; align-items: center; text-underline-offset: 5px" data-ek="tb36e0fab4c">Kinder- &amp; jongerencoaching</a>
+<a href="https://www.nuance-therapie.be/edelstenen-zielenkompas" style="min-height: 32px; display: inline-flex; align-items: center; text-underline-offset: 5px" data-ek="t2a0245ba8b">Edelstenen Zielenkompas</a>
+<p style="margin: 8px 0 0; color: #BFAEA3" data-ek="t12976a960a">Ook voor <a href="https://www.nuance-therapie.be/coaching-hasselt" style="text-underline-offset: 4px" data-ek="tca8fd24f11">Hasselt</a>, <a href="https://www.nuance-therapie.be/coaching-genk" style="text-underline-offset: 4px" data-ek="t27ffb89f8e">Genk</a> en <a href="https://www.nuance-therapie.be/coaching-tongeren" style="text-underline-offset: 4px" data-ek="tc6791e124f">Tongeren</a></p>
+</div>
+<div style="display: flex; flex-direction: column; gap: 6px; font-size: 15px">
+<h3 style="margin: 0 0 6px; font-size: 12.5px; font-weight: 600; letter-spacing: 0.16em; text-transform: uppercase; color: #D6C3B2" data-ek="t6e3d1a72ca">Contact</h3>
+<a href="mailto:verbinding@nuance-therapie.be" style="min-height: 44px; display: inline-flex; align-items: center; text-underline-offset: 5px" data-ek="t611a7ebd58">verbinding@nuance-therapie.be</a>
+<a href="https://wa.me/32489825530" target="_blank" rel="noopener" style="min-height: 44px; display: inline-flex; align-items: center; text-underline-offset: 5px" data-ek="t1ad220ba5f">WhatsApp: +32 489 82 55 30</a>
+<p style="margin: 0; color: #BFAEA3" data-ek="t4dbc54e96e">Anne-Sophie Houwaer</p>
+</div>
+</div>
+<div class="foot-bottom" style="max-width: 1240px; margin: 0 auto; padding: 20px 24px 40px; border-top: 1px solid rgba(234,227,218,0.14); display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px; font-size: 14px; color: #BFAEA3">
+<span data-ek="t4ef8a9f92c">© 2026 Nuance · Created by <a href="https://solynglobal.be" target="_blank" rel="noopener" style="text-underline-offset: 4px" data-ek="tebfb287b8f">Solyn Global</a></span>
+<span><a href="https://www.nuance-therapie.be/faq" style="text-underline-offset: 4px; white-space: nowrap" data-ek="tdc4a05600f">Veelgestelde vragen</a> · <a href="https://www.nuance-therapie.be/privacy" style="text-underline-offset: 4px; white-space: nowrap" data-ek="te748070198">Privacyverklaring</a> · <a href="https://www.nuance-therapie.be/voorwaarden" style="text-underline-offset: 4px; white-space: nowrap" data-ek="t3b83a5d327">Algemene voorwaarden</a> · <a href="/#" data-cookies style="text-underline-offset: 4px; white-space: nowrap" data-ek="t99653d6dce">Cookies</a></span>
+</div>
+</footer>
+<script src="content.js"></script>
+<script src="api/content"></script>
+<script src="assets/content-apply.js"></script>
+<script src="assets/site-extra.js"></script>
+<script src="/cookie.js" defer></script>
+</body>
+</html>
