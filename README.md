@@ -54,7 +54,7 @@ De site is volledig statisch. Op Vercel: importeer de repo, framework "Other", g
 
 - Beroepsbenaming: de site gebruikt "coach & psychosociaal begeleider", niet "psychotherapeut".
 - Logo: de site gebruikt een ivoorkleurige versie van het aangeleverde logo (zelfde vorm, andere kleur). Het origineel is `#83184F`.
-- Prijzen in de dienstenkaarten (€ 85, € 95, € 125, intake € 75), inclusief btw-vermelding.
+- Dienstenkaarten tonen "op aanvraag"; enkel het intakegesprek heeft een prijs (dec 2026).
 - Het e-mailadres `verbinding@nuance-therapie.be` is nog niet actief. Het contactformulier heeft geen server: het opent het e-mailprogramma van de bezoeker met het bericht ingevuld. Voor livegang is een formulierdienst of eigen verwerking nodig.
 - De drie foto's in "Over mij" (`assets/over-mij-*.jpg`) wachten op akkoord van de opdrachtgever.
 - Quote, kindercoaching, privacyverklaring en voorwaarden: zie de briefing.
